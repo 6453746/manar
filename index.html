@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 هدية خاصة لمنار 🎁</title>
+    <link rel="stylesheet" href="1.css">
+    <link rel="icon" href="icon.png">
+   
+</head>
+<body>
+    <div class="stage-counter" id="stageCounter">المرحلة 1/4</div>
+    
+    <div class="container">
+        <div id="stage1" class="stage active">
+            <div class="header">
+                <h1><i class="fas fa-lock"></i> نظام التشفير الآمن</h1>
+                <p>تم اكتشاف محاولة وصول غير مصرح بها</p>
+            </div>
+            
+            <div class="challenge-box">
+                <h2><i class="fas fa-key"></i> التحدي الأول: فك التشفير</h2>
+                <p>لقد تم تشفير رسالة باستخدام خوارزمية بسيطة. هل يمكنك فك تشفيرها؟</p>
+                <p>النص المشفر: <strong style="color: #00ffff; font-size: 1.3rem;">Xlmw gsrh xlwv hzb</strong></p>
+                
+                <div class="input-group">
+                    <input type="text" id="decryption-input" placeholder="أدخل النص المفكوك هنا...">
+                </div>
+                
+                <div class="hint" id="decryption-hint">
+                    <i class="fas fa-lightbulb"></i> تلميح: حاول استخدام تبديل الحروف (كل حرف يتم استبداله بالحرف الذي يسبقه بأربعة مراكز في الأبجدية الإنجليزية)
+                </div>
+                
+                <button onclick="checkDecryption()">
+                    <i class="fas fa-check"></i> تحقق من الحل
+                </button>
+            </div>
+        </div>
+        
+        <div id="stage2" class="stage">
+            <div class="header">
+                <h1><i class="fas fa-shield-alt"></i> نظام التحديات الأمنية</h1>
+                <p>تم تجاوز التشفير الأولي، المزيد من التحديات مطلوبة</p>
+            </div>
+            
+            <div class="challenge-box">
+                <h2><i class="fas fa-user-lock"></i> التحدي الثاني: كلمة المرور</h2>
+                <p>أدخل كلمة المرور الصحيحة للوصول إلى النظام</p>
+                
+                
+                <div class="input-group">
+                    <input type="text" id="password-input" placeholder="أدخل كلمة المرور...">
+                </div>
+                
+                <div class="hint" id="password-hint">
+                    <i class="fas fa-lightbulb"></i> تلميح: تاريخ ميلاد منار(يمكن إدخاله بأي تنسيق)
+                </div>
+                
+                <button onclick="checkPassword()">
+                    <i class="fas fa-unlock"></i> تحقق من كلمة المرور
+                </button>
+            </div>
+        </div>
+        
+        <div id="stage3" class="stage">
+            <div class="header">
+                <h1><i class="fas fa-terminal"></i> نظام المراقبة الآمن</h1>
+                <p>جارٍ التحقق من أذونات الوصول...</p>
+            </div>
+            
+            <div class="terminal-container">
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> تحميل نظام المراقبة...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> جارٍ فحص الثغرات الأمنية...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> اكتشاف نقطة دخول...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> بدء عملية الاختراق...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> جارٍ تحميل البيانات الحساسة...</div>
+                
+                <div class="progress-bar">
+                    <div class="progress" id="hack-progress"></div>
+                </div>
+                
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> تخطي جدران الحماية...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> تجاوز أنظمة الكشف...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> الوصول إلى النظام الأساسي...</div>
+                <div class="terminal-line"><span class="prompt">root@secure-system:~$</span> <span id="hack-message"></span><span class="blink">█</span></div>
+            </div>
+        </div>
+        
+        <div id="stage4" class="stage">
+            <div class="celebration">
+                <h1><i class="fas fa-birthday-cake"></i> مبروك منار!</h1>
+                <div class="birthday-cake">🎂</div>
+                <p>تهانينا الحارة بمناسبة عيد ميلادك الـ25!</p>
+                <p>أنتِ مهندسة أمن سيبراني مذهلة، ونحن فخورون بإنجازاتك</p>
+                <p>استمري في طريقك، العالم يحتاج لمهاراتك وأخلاقياتك المهنية</p>
+                
+                <div class="message">
+                    <p>هذه الهدية مصممة خصيصاً لكِ من صديقك المبرمج ميدو</p>
+                </div>
+                
+                <p>كل عام وأنتِ بألف خير!</p>
+                <p>ثانكيو ❤️</p>
+                
+                <button onclick="createFireworks()">
+                    <i class="fas fa-fire"></i> أشعل الألعاب النارية!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="fireworks" id="fireworks"></div>
+
+   <script src="1.js"></script>
+</body>
+</html>
